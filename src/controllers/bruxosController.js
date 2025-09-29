@@ -81,6 +81,7 @@ const createBruxo = (req, res) => {
       bruxo: novoBruxo,
     });
 };
+
 const deleteBruxo = (req, res) => {
   let id = parseInt(req.params.id);
 
@@ -103,6 +104,7 @@ const deleteBruxo = (req, res) => {
     bruxoRemovido: bruxoParaRemover,
   });
 };
+
 const updateBruxo = (req, res) => {
   const id = parseInt(req.params.id);
   const { nome, casa, anoNascimento, especialidade, nivelMagia, ativo } =
